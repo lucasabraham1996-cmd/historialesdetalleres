@@ -78,7 +78,7 @@ team_colors = {
     # Lista Completa
     "9 de Julio (M)": ("#87CEEB", "#FFFFFF"), "Alianza Lima": ("#000080", "#FFFFFF"), "Aldosivi": ("#008000", "#FFFF00"),
     "All Boys": ("#FFFFFF", "#000000"), "Almagro": ("#000080", "#000000"), "Almirante Brown": ("#000000", "#FFFF00"),
-    "Alumni": ("#FF0000", "#FFFFFF"), "Alvarado": ("#000080", "#FFFFFF"), "América": ("#FFFF00", "#000080"),
+    "Alumni": ("#FF0000", "#FFFFF1"), "Alvarado": ("#000080", "#FFFFFF"), "América": ("#FFFF00", "#000080"),
     "Arsenal": ("#87CEEB", "#FF0000"), "Atlanta": ("#000080", "#FFFF00"), "Atlético Rafaela": ("#87CEEB", "#FFFFFF"),
     "Atlético Paraná": ("#FF0000", "#FFFFFF"), "Atlético Tucumán": ("#87CEEB", "#FFFFFF"), "Barcelona": ("#FFFF00", "#FF0000"),
     "Ben Hur": ("#FFFFFF", "#000080"), "Boca Unidos": ("#FF0000", "#FFFF00"), "Bragantino": ("#FFFFFF", "#000000"),
@@ -216,4 +216,5 @@ with tab2:
         st.markdown(
             partidos_torneo[['Instancia', 'Rival', 'Condición', 'Resultado Coloreado']].rename(columns={'Resultado Coloreado': 'Resultado'}).to_html(escape=False, index=False, classes="custom-table"),
             unsafe_allow_html=True
+
         )
